@@ -1,0 +1,37 @@
+# UI
+streamlit
+
+# Audio / Video
+yt-dlp
+openai-whisper
+pydub
+static-ffmpeg
+ffmpeg-python
+
+# LangChain + Mistral
+langchain
+langchain-core
+langchain-community
+langchain-groq
+langchain-google-genai
+
+# RAG / Vector Database
+chromadb
+langchain-chroma
+
+# Hugging Face Embeddings
+sentence-transformers
+langchain-huggingface
+
+# Document Processing
+pypdf
+python-docx
+
+# Export
+reportlab
+
+# Environment Variables
+python-dotenv
+
+# HTTP / Utilities
+requests
