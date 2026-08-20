@@ -171,25 +171,23 @@ python main.py
 
 ---
 
-## 8. Screenshots & Console Demo
+## 8. Screenshots / Demo
 
-### Studio Console Web UI
-```text
-+-------------------------------------------------------------------------+
-| [● REC 6/6] — Pipeline Complete                                        |
-| 🎛️ REEL: AI Video Assistant                                             |
-| ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| |
-+------------------------------------+------------------------------------+
-| 📌 Session Title                   | 📋 Executive Summary               |
-| The Future of Agentic AI & RAG     | Key insights on models, pipelines  |
-+------------------------------------+------------------------------------+
-| ✅ Action Items                    | 🔑 Key Decisions                   |
-| • Alex to deliver benchmarks by Fri| • Migrate vector store to ChromaDB |
-+------------------------------------+------------------------------------+
-| 💬 Chat with Meeting: "What is the deadline?"                           |
-| 🤖 Assistant: The deadline announced by Alex is next Friday.            |
-+-------------------------------------------------------------------------+
-```
+### 1. Standby Studio Console
+Clean dark analog-console dashboard ready to ingest YouTube links or local video files with live channel selectors.
+![Standby Studio Console](assets/01_standby_console.png)
+
+### 2. Live Session Analysis & Executive Summary
+Processed meeting session featuring generated title, live waveform visualizer, and structured executive summary.
+![Live Session Analysis & Executive Summary](assets/02_pipeline_processing.png)
+
+### 3. Action Items, Key Decisions & Open Questions
+Deep meeting intelligence extraction categorized into actionable cards with status indicators.
+![Action Items, Key Decisions & Open Questions](assets/03_summary_insights.png)
+
+### 4. Interactive RAG Meeting Chat & Markdown Export
+Semantic question-answering over the transcript using ChromaDB + Puter AI with zero hallucinations and one-click notes export.
+![Interactive RAG Meeting Chat & Markdown Export](assets/04_rag_chat.png)
 
 ---
 
